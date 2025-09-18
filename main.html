@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOMA SHEKAR RAJU T - Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <!-- Add Font Awesome for better icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { 
+      font-family: 'Poppins', sans-serif;
+      line-height: 1.6;
+      background-color: #fff;
+      color: #333;
+    }
+    
+    
+    header { 
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: #f8f9fa;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .header-content {
+      z-index: 2;
+      text-align: center;
+    }
+    
+    header h1 {
+      font-size: 5rem;
+      font-weight: 700;
+      color: #333;
+      margin-bottom: 2rem;
+      animation: fadeInUp 1s ease;
+    }
+    
+    .highlight {
+      color: #007bff;
+    }
+    
+    .project {
+      background: #fff;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      padding: 2rem;
+      margin: 2rem 0;
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+    
+    .project:hover {
+      transform: translateY(-10px);
+    }
+    
+    .skill-item {
+      background: #fff;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      padding: 2rem;
+      border-radius: 10px;
+      transition: all 0.3s;
+    }
+    
+    .skill-item:hover {
+      background: #007bff;
+      color: #fff;
+    }
+    
+    .skill-item:hover h4 {
+      color: #fff;
+    }
+    
+    section {
+      padding: 8rem 2rem;
+      background: #fff;
+    }
+    
+    h2, h3 {
+      color: #333;
+      font-size: 3rem;
+      margin-bottom: 3rem;
+      position: relative;
+    }
+    
+    h2::after, h3::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 0;
+      width: 60px;
+      height: 4px;
+      background: #007bff;
+    }
+    
+    .social-links a {
+      display: inline-block;
+      padding: 1rem 2rem;
+      background: #007bff;
+      color: #fff;
+      border-radius: 5px;
+      text-decoration: none;
+      margin: 0.5rem;
+      transition: all 0.3s;
+    }
+    
+    .social-links a:hover {
+      background: #0056b3;
+      transform: translateY(-3px);
+    }
+    
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    /* Add these new styles */
+    .education-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+    }
+    
+    .education-item {
+      background: #fff;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      padding: 2rem;
+      border-radius: 10px;
+      display: flex;
+      align-items: flex-start;
+      gap: 1.5rem;
+      transition: transform 0.3s;
+    }
+    
+    .education-item:hover {
+      transform: translateY(-5px);
+    }
+    
+    .education-icon {
+      font-size: 2rem;
+      color: #007bff;
+    }
+    
+    .education-content h4 {
+      color: #333;
+      font-size: 1.2rem;
+      margin-bottom: 0.5rem;
+    }
+    
+    .education-date {
+      color: #007bff;
+      font-size: 0.9rem;
+      margin-bottom: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="particles" id="particles-js"></div>
+  <div class="header-content floating">
+    <h1>SOMA <span class="highlight">SHEKAR</span> RAJU T</h1>
+    <p>Full Stack Developer & UI Designer</p>
+  </div>
+</header>
+
+<section class="container">
+  <h2>About Me</h2>
+  <p>Possess a basic understanding of full-stack development, Agile methodologies, and database management. Passionate about learning new technologies, problem-solving, and collaborating in a dynamic environment. Eager to apply my skills and grow as a software engineer in a challenging role.</p>
+
+  <h3>Education</h3>
+  <div class="education-grid">
+    <div class="education-item">
+      <div class="education-icon">📚</div>
+      <div class="education-content">
+        <h4>Bachelor of Engineering (B.E.)</h4>
+        <div class="education-date">2020-2024</div>
+        <p>Computer Science & Engineering<br>
+        Saveetha School of Engineering<br>
+        CGPA: 8.0</p>
+      </div>
+    </div>
+    
+    <div class="education-item">
+      <div class="education-icon">🎓</div>
+      <div class="education-content">
+        <h4>Higher Secondary Certificate (HSC)</h4>
+        <div class="education-date">2017-2018</div>
+        <p>Sri Chaitanya Junior College<br>
+        CGPA: 6.8</p>
+      </div>
+    </div>
+    
+    <div class="education-item">
+      <div class="education-icon">🏫</div>
+      <div class="education-content">
+        <h4>Secondary School Certificate (SSC)</h4>
+        <div class="education-date">2018-2020</div>
+        <p>Sri Chaitanya Techno School<br>
+        CGPA: 7.8</p>
+      </div>
+    </div>
+  </div>
+
+  <h3>Skills</h3>
+  <div class="skills-grid">
+    <div class="skill-item">
+      <h4>Programming Languages</h4>
+      <p>Python (OOP), Java (Intermediate)</p>
+    </div>
+    <div class="skill-item">
+      <h4>Web Technology</h4>
+      <p>HTML, CSS, JavaScript (Intermediate)</p>
+    </div>
+    <div class="skill-item">
+      <h4>Frontend Frameworks</h4>
+      <p>React.js (Basic)</p>
+    </div>
+    <div class="skill-item">
+      <h4>Database & Design</h4>
+      <p>MySQL, Figma Application</p>
+    </div>
+  </div>
+
+  <h3>Projects</h3>
+  <div class="project">
+    <h4>AI Agent using Local LLM (Jan – 2025)</h4>
+    <p>Developed an AI agent using a local LLM called Ollama that suggests relevant commands based on user input. Built with Python, HTML, and CSS.</p>
+  </div>
+  <div class="project">
+    <h4>Pet Health Centre Website (September – 2023)</h4>
+    <p>Developed website using HTML, CSS, JavaScript, and PHP with features for appointment scheduling and health record management. Utilized MySQL for database management.</p>
+  </div>
+  <div class="project">
+    <h4>Ecommerce Application in Figma (July – 2023)</h4>
+    <p>Created visually appealing UI with responsive design principles and seamless navigation.</p>
+  </div>
+
+  <h3>Certifications</h3>
+  <ul class="certifications">
+    <li>Cloud Computing - Udemy, Feb 2022</li>
+    <li>Java Full Stack Development - KodNest Internship, Mar 2024</li>
+    <li>Internet of Things (IoT) - NPTEL, Feb 2024</li>
+  </ul>
+
+  <div class="contact">
+    <h3>Let's Connect</h3>
+    <p>Email: tssraju99@gmail.com</p>
+    <p>Phone: +91-9121159199</p>
+    <div class="social-links">
+      <a href="https://github.com/RajuPersional" target="_blank">GitHub</a>
+      <a href="https://www.linkedin.com/in/t-soma-shekar-raju-undefined-55176527b/" target="_blank">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
